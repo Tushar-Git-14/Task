@@ -1,3 +1,7 @@
 This is file 4
+<<<<<<< HEAD
 This is added by C4
 
+=======
+This is added in branch Feature 1a in commit x2
+>>>>>>> Feature-1a
