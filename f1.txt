@@ -1,2 +1,8 @@
 This is file one
+<<<<<<< HEAD
 This is added in feature-1 branch
+=======
+This is added
+THis is added i Feature 2 by commit b1
+
+>>>>>>> Feature-2
